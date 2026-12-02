@@ -1,6 +1,6 @@
 
-import { Sidebar } from "@/components/layout/sidebar";
-import { Header } from "@/components/layout/header";
+import { Sidebar } from "@/components/layout/sidebar-dashboard";
+import { Header } from "@/components/layout/header-dashboard";
 
 type DashboardLayoutProps = {
   children: React.ReactNode;
