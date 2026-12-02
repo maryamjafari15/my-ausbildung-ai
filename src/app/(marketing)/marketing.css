@@ -1,0 +1,69 @@
+/* =================================
+   MARKETING BACKGROUND
+================================= */
+
+.marketing-background {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--background);
+}
+
+/* Grid layer */
+.marketing-background::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(to right, rgba(100, 130, 160, 0.11) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(100, 130, 160, 0.11) 1px, transparent 1px);
+
+  background-size: 40px 40px;
+
+  -webkit-mask-image: radial-gradient(
+    ellipse 65% 65% at 50% 50%,
+    black 0%,
+    black 55%,
+    rgba(0, 0, 0, 0.7) 75%,
+    transparent 100%
+  );
+
+  mask-image: radial-gradient(
+    ellipse 65% 65% at 50% 50%,
+    black 0%,
+    black 55%,
+    rgba(0, 0, 0, 0.7) 75%,
+    transparent 100%
+  );
+}
+
+/* Sky blue ambient glow */
+.marketing-background::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+
+  width: min(1500px, 130vw);
+  height: 850px;
+
+  top: -580px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  border-radius: 50%;
+
+  background: radial-gradient(
+    ellipse at center,
+    var(--sky-blue) 0%,
+    color-mix(in srgb, var(--sky-blue) 65%, transparent) 40%,
+    transparent 72%
+  );
+
+  opacity: 0.85;
+  filter: blur(100px);
+}

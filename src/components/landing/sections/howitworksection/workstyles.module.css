@@ -1,0 +1,743 @@
+/* ========================================
+   HOW IT WORKS SECTION
+======================================== */
+
+.section {
+  background: red !important;
+  min-height: 500px;
+}
+
+.stepCard {
+  background: blue !important;
+  border: 3px solid yellow !important;
+  min-height: 300px !important;
+}
+
+.section {
+  position: relative;
+  overflow: hidden;
+  padding: 120px 0 130px;
+  background: var(--cream, #7b5c14);
+}
+
+.container {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+  position: relative;
+}
+
+/* ========================================
+     SECTION HEADING
+  ======================================== */
+
+.heading {
+  max-width: 680px;
+  margin: 0 auto 90px;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--brown, #8c7658);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  margin-bottom: 22px;
+}
+
+.eyebrow svg {
+  color: #c49c48;
+}
+
+.heading h2 {
+  font-size: clamp(36px, 5vw, 58px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -2px;
+  color: var(--foreground, #252722);
+  margin: 0;
+}
+
+.heading h2 span {
+  color: #648ba5;
+}
+
+.heading p {
+  max-width: 520px;
+  margin: 22px auto 0;
+  color: #77776f;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ========================================
+     JOURNEY LAYOUT
+  ======================================== */
+
+.journey {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 1030px;
+}
+
+.journeyPath {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 850px;
+  overflow: visible;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ========================================
+     BASE CARD
+  ======================================== */
+
+.stepCard {
+  position: relative;
+  z-index: 1;
+  width: 440px;
+  min-height: 360px;
+  padding: 27px;
+  border-radius: 26px;
+  overflow: hidden;
+  isolation: isolate;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.stepCard:hover {
+  transform: translateY(-8px);
+}
+
+.stepCard::before {
+  content: "";
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  filter: blur(65px);
+  opacity: 0.45;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.stepNumber {
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.stepTag {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  opacity: 0.7;
+}
+
+.cardContent {
+  position: relative;
+  z-index: 2;
+}
+
+.cardTitleRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.cardTitleRow h3 {
+  margin: 0;
+  font-size: 35px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.cardTitleRow .mainIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardContent > p {
+  max-width: 350px;
+  margin: 10px 0 22px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.cardWatermark {
+  position: absolute;
+  right: -8px;
+  bottom: -55px;
+  font-size: 210px;
+  font-weight: 800;
+  line-height: 1;
+  opacity: 0.045;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ========================================
+     DISCOVER CARD
+  ======================================== */
+
+.discoverCard {
+  align-self: flex-start;
+  background: #dcecf5;
+  color: #294b62;
+}
+
+.discoverCard::before {
+  background: #e9c96b;
+  top: -80px;
+  right: -80px;
+}
+
+.discoverCard .stepNumber {
+  color: #62869c;
+}
+
+.discoverCard .mainIcon {
+  background: rgba(255, 255, 255, 0.55);
+  color: #426c87;
+}
+
+/* ========================================
+     ORGANIZE CARD
+  ======================================== */
+
+.organizeCard {
+  align-self: flex-end;
+  margin-top: -15px;
+  background: #e8e1d5;
+  color: #594b37;
+}
+
+.organizeCard::before {
+  background: #e9c96b;
+  bottom: -100px;
+  left: -90px;
+}
+
+.organizeCard .stepNumber {
+  color: #9d8968;
+}
+
+.organizeCard .mainIcon {
+  background: rgba(255, 255, 255, 0.55);
+  color: #887653;
+}
+
+/* ========================================
+     ACHIEVE CARD
+  ======================================== */
+
+.achieveCard {
+  align-self: flex-start;
+  margin-top: -5px;
+  background: #dce6da;
+  color: #405443;
+}
+
+.achieveCard::before {
+  background: #e9c96b;
+  top: -80px;
+  right: -90px;
+}
+
+.achieveCard .stepNumber {
+  color: #829781;
+}
+
+.achieveCard .mainIcon {
+  background: rgba(255, 255, 255, 0.55);
+  color: #59755d;
+}
+
+/* ========================================
+     DISCOVER PREVIEW
+  ======================================== */
+
+.searchPreview {
+  padding: 15px;
+  border-radius: 17px;
+  background: rgba(160, 40, 40, 0.67);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  box-shadow: 0 8px 25px rgba(55, 89, 108, 0.06);
+}
+
+.previewTop {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.previewIcon {
+  width: 34px;
+  height: 34px;
+  background: #e5f0f6;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  color: #537c96;
+}
+
+.previewLabel,
+.previewSubLabel {
+  display: block;
+}
+
+.previewLabel {
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.previewSubLabel {
+  font-size: 9px;
+  color: #8295a0;
+  margin-top: 3px;
+}
+
+.previewDots {
+  margin-left: auto;
+  font-size: 12px;
+  color: #9baeb8;
+  letter-spacing: 2px;
+}
+
+.searchInput {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px;
+  margin-top: 14px;
+  border-radius: 9px;
+  background: #f3f8fa;
+  color: #758e9d;
+  font-size: 10px;
+}
+
+.searchMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0;
+  font-size: 9px;
+  color: #8295a0;
+}
+
+.searchMeta > span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.matchBadge {
+  background: #e1efe4;
+  color: #56805e;
+  padding: 5px 8px;
+  border-radius: 20px;
+  font-weight: 700;
+}
+
+.companyResult {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background: #f8fbfc;
+  border-radius: 10px;
+}
+
+.companyLogo {
+  width: 35px;
+  height: 35px;
+  border-radius: 9px;
+  background: #e6edf2;
+  display: grid;
+  place-items: center;
+  color: #62869c;
+}
+
+.companyInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.companyInfo strong,
+.companyInfo span {
+  display: block;
+}
+
+.companyInfo strong {
+  font-size: 10px;
+}
+
+.companyInfo span {
+  font-size: 9px;
+  color: #8295a0;
+  margin-top: 4px;
+}
+
+.companyResult > svg {
+  color: #8295a0;
+}
+
+/* ========================================
+     ORGANIZE PREVIEW
+  ======================================== */
+
+.organizePreview {
+  padding: 15px;
+  border-radius: 17px;
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  box-shadow: 0 8px 25px rgba(100, 80, 45, 0.05);
+}
+
+.organizeHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #75654e;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.organizeHeader svg {
+  color: #9b886a;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+  margin-top: 14px;
+}
+
+.statBox {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px;
+  background: #f7f3eb;
+  border-radius: 11px;
+  color: #887653;
+}
+
+.statBox strong {
+  font-size: 23px;
+  color: #594b37;
+}
+
+.statBox span {
+  font-size: 9px;
+  color: #92836d;
+}
+
+.documentRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  padding: 11px;
+  border-radius: 10px;
+  background: #f7f3eb;
+}
+
+.documentIcon {
+  width: 33px;
+  height: 33px;
+  display: grid;
+  place-items: center;
+  background: #eee7d9;
+  color: #887653;
+  border-radius: 9px;
+}
+
+.documentInfo {
+  flex: 1;
+}
+
+.documentInfo strong,
+.documentInfo span {
+  display: block;
+}
+
+.documentInfo strong {
+  font-size: 10px;
+}
+
+.documentInfo span {
+  margin-top: 4px;
+  font-size: 9px;
+  color: #92836d;
+}
+
+.documentCheck {
+  color: #779576;
+}
+
+/* ========================================
+     ACHIEVE PREVIEW
+  ======================================== */
+
+.aiPreview {
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.68);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 17px;
+  box-shadow: 0 8px 25px rgba(64, 84, 67, 0.06);
+}
+
+.aiHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.aiAvatar {
+  width: 39px;
+  height: 39px;
+  border-radius: 12px;
+  background: #e6eee2;
+  display: grid;
+  place-items: center;
+  color: #59755d;
+}
+
+.aiInfo {
+  flex: 1;
+}
+
+.aiInfo strong,
+.aiInfo span {
+  display: block;
+}
+
+.aiInfo strong {
+  font-size: 10px;
+}
+
+.aiInfo > span {
+  font-size: 9px;
+  margin-top: 5px;
+  color: #83907e;
+}
+
+.aiHeader > svg {
+  color: #a58b54;
+}
+
+.onlineDot {
+  display: inline-block !important;
+  width: 6px;
+  height: 6px;
+  background: #82ad7d;
+  border-radius: 50%;
+  margin-right: 4px;
+}
+
+.aiMessage {
+  margin-top: 14px;
+  padding: 12px;
+  background: #f2f6ef;
+  border-radius: 11px 11px 11px 3px;
+  color: #637360;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.aiSuggestion {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 12px;
+  padding: 10px;
+  background: #e8efe4;
+  border-radius: 9px;
+  color: #58745a;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.aiSuggestion span {
+  flex: 1;
+}
+
+/* ========================================
+     FINAL DESTINATION
+  ======================================== */
+
+.destination {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: fit-content;
+  margin: 0 auto;
+  padding: 19px 35px;
+  background: #e8e1d5;
+  border: 1px solid rgba(140, 118, 88, 0.15);
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(65, 55, 40, 0.06);
+}
+
+.destinationIcon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: #f7f3eb;
+  border-radius: 14px;
+  color: #887653;
+}
+
+.destination > div:nth-child(2) span {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: #95846b;
+}
+
+.destination h3 {
+  margin: 5px 0 0;
+  font-size: 20px;
+  color: #594b37;
+  letter-spacing: -0.5px;
+}
+
+.destinationDecoration {
+  color: #c5a65c;
+  margin-left: 20px;
+}
+
+/* ========================================
+     RESPONSIVE
+  ======================================== */
+
+@media (max-width: 900px) {
+  .journey {
+    min-height: auto;
+    gap: 45px;
+  }
+
+  .journeyPath {
+    opacity: 0.5;
+  }
+
+  .stepCard {
+    width: min(440px, 85%);
+  }
+
+  .organizeCard {
+    margin-top: 0;
+  }
+
+  .achieveCard {
+    margin-top: 0;
+  }
+
+  .destination {
+    margin-top: 50px;
+  }
+}
+
+@media (max-width: 600px) {
+  .section {
+    padding: 85px 0;
+  }
+
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  .heading {
+    margin-bottom: 55px;
+  }
+
+  .heading h2 {
+    font-size: 36px;
+    letter-spacing: -1.3px;
+  }
+
+  .heading p {
+    font-size: 14px;
+  }
+
+  .journey {
+    gap: 28px;
+  }
+
+  .journeyPath {
+    display: none;
+  }
+
+  .stepCard {
+    width: 100%;
+    min-height: auto;
+    padding: 22px;
+    border-radius: 22px;
+  }
+
+  .discoverCard,
+  .organizeCard,
+  .achieveCard {
+    align-self: center;
+    margin-top: 0;
+  }
+
+  .cardTitleRow h3 {
+    font-size: 30px;
+  }
+
+  .cardContent > p {
+    font-size: 12px;
+  }
+
+  .cardWatermark {
+    font-size: 160px;
+  }
+
+  .destination {
+    width: 100%;
+    padding: 18px;
+    gap: 12px;
+    margin-top: 35px;
+  }
+
+  .destination h3 {
+    font-size: 16px;
+  }
+
+  .destinationDecoration {
+    margin-left: auto;
+  }
+}
+.stepCard {
+  background: #dcecf5 !important;
+  border: 3px solid red !important;
+  width: 440px !important;
+  min-height: 360px !important;
+  padding: 27px !important;
+  border-radius: 26px !important;
+}

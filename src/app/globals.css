@@ -1,4 +1,3 @@
-
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
@@ -10,62 +9,69 @@
 ======================================== */
 
 :root {
-  --cream: #F1EEE7;
-  --sky-blue: #A9D7F2;
-  --lavender: #DCD8F0;
-  --sage: #DCEBE1;
-  --sand: #E9E1D6;
-  --brand: #8C7658;
+  --cream: #f1eee7;
+  --sky-blue: #a9d7f2;
+  --lavender: #dcd8f0;
+  --sage: #dcebe1;
+  --sand: #edd068eb;
+  --brand: #8c7658;
+
+  /* Blue Brand Palette */
+  --blue-primary: #347fa6;
+  --blue-deep: #24536d;
+  --blue-soft: #e8f3f9;
+  --blue-muted: #d5eaf5;
+  --blue-hover: #286b8f;
 
   /* Light Mode */
 
-  --background: #F8F7F4;
+  --background: #f8f7f4;
   --foreground: #292824;
 
-  --card: #FFFFFF;
+  --card: #ffffff;
   --card-foreground: #292824;
 
-  --popover: #FFFFFF;
+  --popover: #ffffff;
   --popover-foreground: #292824;
 
-  --primary: #8C7658;
-  --primary-foreground: #FFFFFF;
+  --primary: #8c7658;
+  --primary-foreground: #ffffff;
 
-  --secondary: #F1EEE7;
+  --secondary: #f1eee7;
   --secondary-foreground: #454239;
 
-  --muted: #F3F1EC;
+  --muted: #f3f1ec;
   --muted-foreground: #858078;
 
-  --accent: #E9E1D6;
+  --accent: #e9e1d6;
   --accent-foreground: #454239;
 
-  --destructive: #DC5555;
+  --destructive: #dc5555;
 
-  --border: #EAE6DF;
-  --input: #E5E0D7;
-  --ring: #A28C6D;
+  --border: #eae6df;
+  --input: #e5e0d7;
+  --ring: #a28c6d;
 
   /* Charts */
 
-  --chart-1: #8C7658;
-  --chart-2: #A9D7F2;
-  --chart-3: #A9BDAE;
-  --chart-4: #B9ACD9;
-  --chart-5: #D6B68D;
+  --chart-1: #8c7658;
+  --chart-2: #a9d7f2;
+  --chart-3: #a9bdae;
+  --chart-4: #b9acd9;
+  --chart-5: #d6b68d;
 
   --radius: 0.75rem;
 
   /* Sidebar */
 
-  --sidebar: #FFFFFF;
+  --sidebar: #ffffff;
   --sidebar-foreground: #454239;
-  --sidebar-primary: #8C7658;
-  --sidebar-primary-foreground: #FFFFFF;
-  --sidebar-accent: #F1EEE7;
+  --sidebar-primary: #8c7658;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f1eee7;
   --sidebar-accent-foreground: #454239;
-  --sidebar-border: #EAE6DF;
-  --sidebar-ring: #A28C6D;
+  --sidebar-border: #eae6df;
+  --sidebar-ring: #a28c6d;
 }
 
 /* ========================================
@@ -74,46 +80,46 @@
 
 .dark {
   --background: #191918;
-  --foreground: #F1EEE7;
+  --foreground: #f1eee7;
 
   --card: #242321;
-  --card-foreground: #F1EEE7;
+  --card-foreground: #f1eee7;
 
   --popover: #242321;
-  --popover-foreground: #F1EEE7;
+  --popover-foreground: #f1eee7;
 
-  --primary: #B49A75;
+  --primary: #b49a75;
   --primary-foreground: #191918;
 
-  --secondary: #302E29;
-  --secondary-foreground: #F1EEE7;
+  --secondary: #302e29;
+  --secondary-foreground: #f1eee7;
 
-  --muted: #302E29;
-  --muted-foreground: #AAA49A;
+  --muted: #302e29;
+  --muted-foreground: #aaa49a;
 
-  --accent: #39352E;
-  --accent-foreground: #F1EEE7;
+  --accent: #39352e;
+  --accent-foreground: #f1eee7;
 
-  --destructive: #E16B6B;
+  --destructive: #e16b6b;
 
   --border: #393630;
   --input: #393630;
-  --ring: #B49A75;
+  --ring: #b49a75;
 
-  --chart-1: #B49A75;
-  --chart-2: #A9D7F2;
-  --chart-3: #A9BDAE;
-  --chart-4: #B9ACD9;
-  --chart-5: #D6B68D;
+  --chart-1: #b49a75;
+  --chart-2: #a9d7f2;
+  --chart-3: #a9bdae;
+  --chart-4: #b9acd9;
+  --chart-5: #d6b68d;
 
-  --sidebar: #211F1D;
-  --sidebar-foreground: #F1EEE7;
-  --sidebar-primary: #B49A75;
+  --sidebar: #211f1d;
+  --sidebar-foreground: #f1eee7;
+  --sidebar-primary: #b49a75;
   --sidebar-primary-foreground: #191918;
-  --sidebar-accent: #302E29;
-  --sidebar-accent-foreground: #F1EEE7;
+  --sidebar-accent: #302e29;
+  --sidebar-accent-foreground: #f1eee7;
   --sidebar-border: #393630;
-  --sidebar-ring: #B49A75;
+  --sidebar-ring: #b49a75;
 }
 
 /* ========================================
@@ -131,9 +137,8 @@
   --color-sage: var(--sage);
   --color-sand: var(--sand);
 
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-  --font-heading: var(--font-geist-sans);
+  --font-sans: var(--font-plus-jakarta);
+  --font-heading: var(--font-plus-jakarta);
 
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);
@@ -197,7 +202,7 @@ html {
 
 body {
   min-height: 100vh;
-  font-family: var(--font-geist-sans), sans-serif;
+  font-family: var(--font-plus-jakarta), sans-serif;
   background: var(--background);
   color: var(--foreground);
 }
