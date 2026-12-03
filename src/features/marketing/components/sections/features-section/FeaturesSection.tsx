@@ -17,7 +17,7 @@ import { Autoplay } from "swiper/modules";
 import "swiper/css";
 import styles from "./FeaturesSection.module.css";
 
-import SectionHeading from "../ui/SectionHeading";
+import SectionHeading from "../../ui/SectionHeading";
 
 const features = [
   {

@@ -1,6 +1,6 @@
 
-import SiteHeader from "@/components/layout/header-site";
-import SiteFooter from "@/components/layout/footer-site";
+import SiteHeader from "@/components/layout/site/HeaderSite";
+import SiteFooter from "@/components/layout/site/FooterSite";
 import "./marketing.css";
 
 export default function MarketingLayout({

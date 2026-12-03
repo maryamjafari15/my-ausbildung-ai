@@ -16,7 +16,7 @@ import {
 
 import { motion } from "framer-motion";
 
-import styles from "./workstyles.module.css";
+import styles from "./test.module.css";
 
 const steps = [
   {

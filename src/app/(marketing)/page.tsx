@@ -1,8 +1,7 @@
-import HeroSection from "@/components/landing/sections/HeroSection";
-import ProductOverview from "@/components/landing/sections/ProductOverview";
-import FeaturesSection from "@/components/landing/sections/FeaturesSection";
-import HowItWorksSection from "@/components/landing/sections/howitworksection/HowItWorksSection";
-
+import HeroSection from "@/features/marketing/components/sections/hero/HeroSection";
+import ProductOverview from "@/features/marketing/components/sections/product-overview/ProductOverview";
+import FeaturesSection from "@/features/marketing/components/sections/features-section/FeaturesSection";
+import HowItWorksSection from "@/features/marketing/components/sections/how-it-works/Test";
 export default function Home() {
   return (
     <main className='flex flex-1 flex-col'>

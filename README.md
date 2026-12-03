@@ -1,36 +1,82 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MyAusbildung AI 🇩🇪
 
-## Getting Started
+**An AI-powered platform to simplify and manage the German Ausbildung journey.**
 
-First, run the development server:
+MyAusbildung AI is a web application currently under development, designed to help international applicants organize, manage, and navigate the process of finding and applying for vocational training (Ausbildung) opportunities in Germany.
+
+The platform aims to bring the entire Ausbildung journey into one place — from discovering companies and tracking applications to organizing documents, managing deadlines, and receiving AI-powered assistance.
+
+## 🎯 Project Goals
+
+The main goal is to make the German Ausbildung application process more organized, accessible, and manageable for international candidates.
+
+### Planned Features
+
+- **Dashboard:** An overview of application progress, upcoming deadlines, and important activities.
+- **Company Explorer:** Discover, search, and manage German companies offering Ausbildung positions.
+- **Application Tracker:** Track applications, monitor their status, and manage the recruitment process.
+- **Task Management:** Organize daily activities, deadlines, and important application steps.
+- **Document Management:** Store and organize essential application documents, certificates, and CVs.
+- **AI Assistant:** Get intelligent guidance, application support, and personalized recommendations.
+- **Personal Settings:** Manage profile information and application preferences.
+
+## 🛠️ Tech Stack
+
+The project is being developed using modern web technologies.
+
+- **Framework:** Next.js
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **UI Components:** shadcn/ui
+- **Database & Backend:** Supabase
+- **AI Integration:** OpenAI API
+- **Workflow Automation:** n8n
+- **Version Control:** Git & GitHub
+
+_Some integrations are planned and will be implemented during development._
+
+## 🚧 Development Status
+
+<text>Currently in active development.</text>
+
+The initial focus is on building the user interface, designing the application architecture, and implementing the core dashboard and management sections.
+
+New features and integrations will be introduced progressively.
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Navigate to the project directory:
+
+```bash
+cd myausbildung-ai
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 💡 Vision
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+MyAusbildung AI aims to become a practical digital companion for international applicants who want to start their professional careers in Germany.
 
-## Learn More
+By combining application management, document organization, workflow automation, and artificial intelligence, the platform seeks to make the Ausbildung journey simpler and more transparent.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**MyAusbildung AI — Your journey to Ausbildung in Germany, organized.** 🇩🇪
