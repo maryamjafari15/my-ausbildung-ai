@@ -2,11 +2,12 @@
    MARKETING BACKGROUND
 ================================= */
 
+
 .marketing-background {
   position: relative;
   isolation: isolate;
   min-height: 100vh;
-  overflow: hidden;
+  overflow: clip;
   background: var(--background);
 }
 

@@ -6,7 +6,7 @@ export default function SignUpPage() {
 
       <div>
         <p className="text-sm font-semibold text-indigo-600 mb-2">
-          Get started ✨
+          Get started!
         </p>
 
         <h1 className="text-3xl font-bold text-gray-900">

@@ -4,7 +4,7 @@ export default function SignInPage() {
   return (
     <div>
       <p className='text-sm font-semibold text-indigo-600 mb-2'>
-        Welcome back 👋
+        Welcome back!
       </p>
 
       <h1 className='text-3xl font-bold text-gray-900'>

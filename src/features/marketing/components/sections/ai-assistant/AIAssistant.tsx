@@ -1,6 +1,9 @@
 const AIAssistant = () => {
   return (
-    <section className='relative isolate overflow-hidden px-6 py-24 md:py-32'>
+    <section
+      id='ai-assistant'
+      className='relative isolate overflow-hidden px-6 py-24 md:py-32'
+    >
       {/* Section Background Glow */}
       {/* Center Purple Glow */}
       <div className='pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[400px] w-[400px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-purple-300/30 blur-[130px]' />

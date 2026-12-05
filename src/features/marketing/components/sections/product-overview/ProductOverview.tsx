@@ -9,7 +9,10 @@ import {
 
 export default function ProductOverview() {
   return (
-    <section className='relative w-full overflow-hidden px-5 pb-20 pt-6 sm:px-8 sm:pb-24 lg:pb-28'>
+    <section
+      id='product-overview'
+      className='relative w-full overflow-hidden px-5 pb-20 pt-6 sm:px-8 sm:pb-24 lg:pb-28'
+    >
       {/* Background Decoration */}
       <div
         aria-hidden='true'

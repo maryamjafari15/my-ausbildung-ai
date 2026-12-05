@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const FinalCTA = () => {
   return (
-    <section className='px-6 py-20 md:py-28'>
+    <section className='px-6 py-6 md:py-10'>
       <div className='mx-auto max-w-6xl  px-4 py-12 text-center sm:px-12 md:py-24'>
         <div className='mx-auto max-w-3xl'>
           <span className='text-sm font-semibold tracking-wide text-emerald-900'>
