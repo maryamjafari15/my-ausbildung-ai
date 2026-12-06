@@ -137,6 +137,12 @@
   --color-sage: var(--sage);
   --color-sand: var(--sand);
 
+  --color-blue-primary: var(--blue-primary);
+  --color-blue-deep: var(--blue-deep);
+  --color-blue-soft: var(--blue-soft);
+  --color-blue-muted: var(--blue-muted);
+  --color-blue-hover: var(--blue-hover);
+
   --font-sans: var(--font-plus-jakarta);
   --font-heading: var(--font-plus-jakarta);
 

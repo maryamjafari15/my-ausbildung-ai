@@ -34,7 +34,7 @@ export default function AuthLayout({ children }: AuthLayoutProps) {
       <section className='relative hidden min-h-screen overflow-hidden lg:block'>
         {/* Background Image */}
         <Image
-          src='/assets/authPage/auth-bg.jpg'
+          src='/assets/authPage/auth-bg-picture.jpg'
           alt='MyAusbildung background'
           fill
           priority
