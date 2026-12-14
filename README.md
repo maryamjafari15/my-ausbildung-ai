@@ -48,7 +48,7 @@ New features and integrations will be introduced progressively.
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone 
 ```
 
 Navigate to the project directory:
